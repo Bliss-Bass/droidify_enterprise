@@ -8,6 +8,6 @@ enum class InstallerType {
     ROOT;
 
     companion object {
-        val Default: InstallerType = ROOT
+        val Default: InstallerType = SESSION
     }
 }
