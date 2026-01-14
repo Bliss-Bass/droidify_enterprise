@@ -93,7 +93,7 @@ data class Repository(
                 name = "Default",
                 description = "The default repository",
                 enabled = true,
-                fingerprint = "",
+                fingerprint = "619A715C3A5FDB564A5CF189BCDBB5056B6767DC3CCFAA695E09D6D6EAE6A398",
             ),
         )
 
