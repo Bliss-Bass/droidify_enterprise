@@ -49,7 +49,6 @@ import java.net.InetSocketAddress
 import java.net.Proxy
 import javax.inject.Inject
 import kotlin.time.Duration.Companion.INFINITE
-import kotlin.time.Duration.Companion.hours
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -57,6 +56,7 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.collectIndexed
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.launch
+import kotlin.time.Duration.Companion.days
 
 @HiltAndroidApp
 class Droidify : Application(), SingletonImageLoader.Factory, Configuration.Provider {
@@ -193,7 +193,7 @@ class Droidify : Application(), SingletonImageLoader.Factory, Configuration.Prov
         val isCompleted = jobScheduler?.allPendingJobs
             ?.any { it.id == Constants.JOB_ID_SYNC } == false
         if ((force || isCompleted) && syncConditions != null) {
-            val period = 12.hours.inWholeMilliseconds
+            val period = 7.days.inWholeMilliseconds
             val job = SyncService.Job.create(
                 context = this,
                 periodMillis = period,
