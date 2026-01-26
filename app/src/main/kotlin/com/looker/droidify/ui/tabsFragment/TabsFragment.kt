@@ -235,11 +235,11 @@ class TabsFragment : ScreenFragment() {
                     true
                 }
 
-            add(1, 0, 0, stringRes.repositories)
+            /*add(1, 0, 0, stringRes.repositories)
                 .setOnMenuItemClickListener {
                     view.post { mainActivity.navigateRepositories() }
                     true
-                }
+                }*/
 
             add(1, 0, 0, stringRes.settings)
                 .setOnMenuItemClickListener {

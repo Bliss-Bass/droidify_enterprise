@@ -218,13 +218,6 @@ private fun AppListTopBar(
             }
             DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
                 DropdownMenuItem(
-                    text = { Text("Repositories") },
-                    onClick = {
-                        expanded = false
-                        onNavigateToRepos()
-                    },
-                )
-                DropdownMenuItem(
                     text = { Text("Settings") },
                     onClick = {
                         expanded = false

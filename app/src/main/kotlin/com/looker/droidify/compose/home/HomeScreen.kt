@@ -74,9 +74,6 @@ private fun HomeContent(
         Button(onClick = onNavigateToApps, modifier = Modifier.fillMaxWidth()) {
             Text("Browse Apps")
         }
-        Button(onClick = onNavigateToRepos, modifier = Modifier.fillMaxWidth()) {
-            Text("Repositories")
-        }
         Button(onClick = onNavigateToSettings, modifier = Modifier.fillMaxWidth()) {
             Text("Settings")
         }

@@ -423,10 +423,10 @@ class SettingsFragment : Fragment() {
                 createExportFileForSettings.launch(SETTINGS_BACKUP_NAME)
             }
             importRepos.root.setOnClickListener {
-                openImportFileForRepos.launch(arrayOf(BACKUP_MIME_TYPE))
+                // openImportFileForRepos.launch(arrayOf(BACKUP_MIME_TYPE))
             }
             exportRepos.root.setOnClickListener {
-                createExportFileForRepos.launch(REPO_BACKUP_NAME)
+                // createExportFileForRepos.launch(REPO_BACKUP_NAME)
             }
             allowBackgroundWork.root.setOnClickListener {
                 requireContext().requestBatteryFreedom()
